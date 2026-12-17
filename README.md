@@ -221,3 +221,8 @@ ctxgen/
 ├── pyproject.toml
 └── README.md
 ```
+## Support
+
+If this tool saved you time or helped with your workflow, you can buy me a White Monster on Patreon:
+
+[![Patreon](https://img.shields.io/badge/Patreon-Buy%20me%20a%20Monster-F96854?style=for-the-badge&logo=patreon&logoColor=white)](https://www.patreon.com/obormot_mr)
