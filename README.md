@@ -221,6 +221,15 @@ ctxgen/
 ├── pyproject.toml
 └── README.md
 ```
+## Feedback & Contributing
+
+This project is actively evolving, and I'd genuinely appreciate your input!
+
+- **Found a bug or have an idea?** Open an [Issue](../../issues) — even small suggestions for the next release are welcome.
+- **Want to improve the code?** Feel free to submit a Pull Request or just leave a review/critique on the current implementation.
+
+Every bit of feedback helps make this tool better.
+
 ## Support
 
 If this tool saved you time or helped with your workflow, you can buy me a White Monster on Patreon:
